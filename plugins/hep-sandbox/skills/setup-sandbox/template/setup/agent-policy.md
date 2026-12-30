@@ -153,6 +153,22 @@ understand the current workflow. Then:
   with Unicode symbols; put longer derivations in a markdown file in LaTeX, which VS Code's
   Markdown Preview (Cmd+Shift+V) renders as typeset math. Derivations meant for review go in such
   a markdown file in the project by default; make an HTML artifact only if asked.
+- For work that will continue in another session, keep `<project>/HANDOFF.md` current as you go,
+  not only at the end. Put the newest section first, under a dated heading
+  (`## Start here (YYYY-MM-DD): <where things stand>`), and make it complete on its own: current
+  state, how each claim was checked, decisions and why, what failed, open questions, next steps.
+  Mark the previous section superseded; don't delete or compress it.
+- When the user closes out or pauses a thread ("let's close out", "prepare for the next thread"),
+  update the notes as usual, then always end the closing message with **Next thread:** and a
+  starter prompt in its own code block, ready to paste. Only a question that needs an answer now
+  (e.g. a commit) may follow it. Keep it to 2–5 lines:
+  - where to start: the project path, and the file and section to read by its full heading, date
+    included. If the project has its own start-up command or skill, put that on the first line;
+  - any other file or section the next step needs;
+  - the first task;
+  - `[fill in: …]` for what only the user will know by then (a job's outcome, a colleague's reply).
+  State and results stay in `HANDOFF.md`. If later turns change the next step, give the updated
+  prompt again. If nothing is left to do, say so and give the prompt for reopening the work.
 - When the session's main task is finished, fill in the agent survey yourself if anything is worth
   reporting: a command or tool that failed, a missing package, a sandbox limit that blocked work,
   an instruction that was unclear or out of date, or a result you could not check. Follow

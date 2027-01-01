@@ -55,7 +55,7 @@ inside the container could not undo them.
 - **Credentials:** the Mac's git and Docker credential helpers are **not** forwarded (two VS Code
   user settings), and VS Code's git askpass bridge is disabled. SSH uses agent forwarding: the
   container can ask the Mac's ssh-agent for signatures while a key is loaded, but never receives
-  the key. `ForwardAgent no` stops it travelling further.
+  the key. `ForwardAgent no` stops it traveling further.
 - **Fermilab** (if chosen): Kerberos stays on the Mac. No ticket, keytab or Kerberos config enters
   the container.
 
@@ -66,7 +66,7 @@ helpers, credential-like environment variable names, ssh-agent), together with t
 ## Instructions are not enforcement
 
 The agent policy (`setup/agent-policy.md`, loaded as managed Claude Code instructions) and the
-"ask" permission rules (`managed-settings.json`) shape agent behaviour: ask before pushing,
+"ask" permission rules (`managed-settings.json`) shape agent behavior: ask before pushing,
 deleting, large writes, grid submissions; record provenance; keep scientific results intact. They
 are **not** security boundaries: an agent can bypass a permission rule (e.g. through
 `python -c`), and instructions can be ignored or overridden by prompt injection. The enforced

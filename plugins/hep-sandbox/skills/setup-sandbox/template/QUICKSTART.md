@@ -140,6 +140,8 @@ docker run --rm -v hep-builds:/builds:ro -v "$HOME":/backup ubuntu:24.04 \
   `setup/managed-settings.json` do need a rebuild.
 - **Project notes for agents** can live in each project's `agent-notes/` folder, loaded via
   that project's `CLAUDE.md` (`@agent-notes/INDEX.md`).
+- **Ending a session:** say "let's close out". The agent updates the project's `HANDOFF.md` and
+  gives you a short prompt to paste into the next thread.
 
 ## Improving the setup: the agent survey
 
